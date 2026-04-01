@@ -11,6 +11,14 @@
 2. Replace `YOUR-BUNDLE-LINK` in `thank-you.html` with your paid bundle URL slug.
 3. Optional: update the discount code (`COLOR30`) and social proof lines.
 
+## Local preview (Windows-friendly)
+1. Start a local server:
+   - macOS/Linux: `python3 -m http.server 8000`
+   - Windows PowerShell: `py -m http.server 8000`
+2. Open:
+   - `http://127.0.0.1:8000/landing-freebie/index.html`
+   - `http://127.0.0.1:8000/landing-freebie/thank-you.html`
+
 ## Deploy to Netlify (fastest)
 1. Push this repo to GitHub.
 2. In Netlify, choose **Add new project → Import from Git**.
