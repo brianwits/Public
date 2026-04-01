@@ -8,7 +8,8 @@
       name="description"
       content="Thanks for signing up! Grab your free printable now and save 30% on the full 120-page colouring bundle."
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="/landing-freebie/styles.css" />
+    <script src="/landing-freebie/site-config.js" defer></script>
   </head>
   <body>
     <main class="page thanks-page">
@@ -19,12 +20,19 @@
           Tap below to open Gumroad and download your free Ocean Animals Colouring Pack.
         </p>
 
-        <a class="cta-link" href="https://gumroad.com/l/YOUR-FREEBIE-LINK" target="_blank" rel="noopener noreferrer">
+        <a
+          class="cta-link"
+          id="freebie-link"
+          href="https://gumroad.com/l/YOUR-FREEBIE-LINK"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           Download my free printable
         </a>
 
         <p class="note">
-          If the button doesn’t open, copy this link: gumroad.com/l/YOUR-FREEBIE-LINK
+          If the button doesn’t open, copy this link:
+          <span id="freebie-link-text">gumroad.com/l/YOUR-FREEBIE-LINK</span>
         </p>
       </section>
 
@@ -40,7 +48,13 @@
           <li>Today only: <strong>30% off</strong> with code <code>COLOR30</code></li>
         </ul>
 
-        <a class="cta-link secondary" href="https://gumroad.com/l/YOUR-BUNDLE-LINK" target="_blank" rel="noopener noreferrer">
+        <a
+          class="cta-link secondary"
+          id="bundle-link"
+          href="https://gumroad.com/l/YOUR-BUNDLE-LINK"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           View the full bundle
         </a>
       </section>

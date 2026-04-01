@@ -4,11 +4,12 @@
 - `index.html`: mobile-first lead capture page
 - `thank-you.html`: instant freebie delivery + bundle upsell
 - `styles.css`: responsive styling for both pages
+- `site-config.js`: single source of truth for Gumroad URLs
 - `netlify.toml`: Netlify redirect config
 
 ## Before you publish
-1. Replace `YOUR-FREEBIE-LINK` in `thank-you.html` with your Gumroad freebie URL slug.
-2. Replace `YOUR-BUNDLE-LINK` in `thank-you.html` with your paid bundle URL slug.
+1. Replace `YOUR-FREEBIE-LINK` in `site-config.js` with your Gumroad freebie URL slug.
+2. Replace `YOUR-BUNDLE-LINK` in `site-config.js` with your paid bundle URL slug.
 3. Optional: update the discount code (`COLOR30`) and social proof lines.
 
 ## Local preview (Windows-friendly)
