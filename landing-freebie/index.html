@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Ocean Animals Colouring Pack | Tiny Makers Club</title>
+    <meta
+      name="description"
+      content="Download a free printable kids' colouring pack in 30 seconds. Grab your Ocean Animals pages instantly and get bonus creative play ideas in your inbox."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/landing-freebie/styles.css" />
+      <script src="/landing-freebie/site-config.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero card">
+        <p class="eyebrow">FREE PRINTABLE FOR AGES 3–8</p>
+        <h1>Free Ocean Animals Colouring Pack</h1>
+        <p class="subhead">
+          Get 8 adorable, screen-free colouring pages your kids can start today — sent free to your inbox in under a minute.
+        </p>
+
+        <ul class="benefits" aria-label="What's included">
+          <li>8 high-resolution printable pages (PDF)</li>
+          <li>Kid-friendly line art (thick outlines for little hands)</li>
+          <li>Bonus: 5 low-prep activity prompts for parents</li>
+        </ul>
+
+        <form
+          class="capture-form"
+          name="free-colouring-pack"
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+          action="/thank-you"
+        >
+          <input type="hidden" name="form-name" value="free-colouring-pack" />
+          <p class="hidden">
+            <label>
+              Don’t fill this out if you’re human:
+              <input name="bot-field" />
+            </label>
+          </p>
+
+          <label for="firstName">Parent first name</label>
+          <input id="firstName" name="firstName" type="text" placeholder="Jamie" required />
+
+          <label for="email">Best email for your free printable</label>
+          <input id="email" name="email" type="email" placeholder="you@email.com" required />
+
+          <button type="submit">Send me the free colouring pack</button>
+          <p class="privacy">No spam. Unsubscribe anytime.</p>
+        </form>
+
+        <p class="micro-proof">
+          Loved by 14,000+ parents, preschool teachers, and homeschool families.
+        </p>
+      </section>
+
+      <section class="social-proof card">
+        <h2>Why parents save these pages on Pinterest</h2>
+        <div class="quotes">
+          <blockquote>
+            “Printed these before dinner and my 5-year-old stayed happily busy for 40 minutes.”
+            <cite>— Lauren M.</cite>
+          </blockquote>
+          <blockquote>
+            “The outlines are perfect for toddlers and my first grader too.”
+            <cite>— Miss K, Kindergarten Teacher</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="faq card">
+        <h2>Quick FAQs</h2>
+        <details>
+          <summary>How do I get the free files?</summary>
+          <p>
+            Submit your email and you’ll land on a thank-you page with your instant Gumroad freebie link.
+          </p>
+        </details>
+        <details>
+          <summary>Can I print this more than once?</summary>
+          <p>Yes — print as many times as you want for your own family or classroom use.</p>
+        </details>
+        <details>
+          <summary>What paper works best?</summary>
+          <p>Standard US Letter paper is perfect. For paint or markers, use heavier paper/cardstock.</p>
+        </details>
+      </section>
+    </main>
+  </body>
+</html>

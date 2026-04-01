@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/landing-freebie/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/thank-you"
+  to = "/landing-freebie/thank-you.html"
+  status = 200
