@@ -5,7 +5,7 @@
 - `thank-you.html`: instant freebie delivery + bundle upsell
 - `styles.css`: responsive styling for both pages
 - `site-config.js`: single source of truth for Gumroad URLs
-- `netlify.toml`: Netlify redirect config
+- `../netlify.toml`: Netlify redirect config (must live at the repo root)
 
 ## Before you publish
 1. Replace `YOUR-FREEBIE-LINK` in `site-config.js` with your Gumroad freebie URL slug.
@@ -27,10 +27,11 @@
    - Build command: *(leave blank)*
    - Publish directory: `.`
 4. Deploy.
-5. In **Site configuration → Forms**, verify submissions are being captured.
+5. Confirm Netlify detects the root `netlify.toml` so `/` and `/thank-you` redirect to the landing pages.
+6. In **Site configuration → Forms**, verify submissions are being captured.
 
 ## Pinterest / TikTok sharing links
-- Landing URL: `https://YOUR-DOMAIN/landing-freebie/index.html`
-- Thank-you URL: `https://YOUR-DOMAIN/landing-freebie/thank-you.html`
+- Landing URL: `https://YOUR-DOMAIN/`
+- Thank-you URL: `https://YOUR-DOMAIN/thank-you`
 
 Tip: create one Bitly link for each channel so you can track click-through rate separately.
